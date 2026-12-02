@@ -640,7 +640,7 @@ Vote on features in [Discussions](https://github.com/AIPMAndy/andy-follows/discu
 ## 📖 Learn More
 
 - 📘 [Andy's Freedom House Framework](docs/freedom-house.md) — Deep dive into the 3-pillar strategy
-- 🔧 [How It Works](docs/architecture.md) — Technical architecture and data flow
+- 🔧 [How It Works](PROJECT_OVERVIEW.md) — Technical architecture and data flow
 - 📊 [Sample Digest](examples/sample-digest.md) — See what you'll get
 - 🆚 [vs. follow-builders](docs/follow-builders-analysis.md) — Detailed comparison
 
